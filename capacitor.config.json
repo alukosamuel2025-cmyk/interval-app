@@ -1,0 +1,9 @@
+{
+  "appId": "ai.freeable.interval",
+  "appName": "Interval",
+  "webDir": "www",
+  "server": {
+    "url": "https://www.freeable.ai/s/mystriooadressactivity/download",
+    "allowNavigation": ["freeable.ai", "*.freeable.ai"]
+  }
+}
