@@ -4,6 +4,6 @@
   "webDir": "www",
   "server": {
     "url": "https://www.freeable.ai/s/mystriooadressactivity/download",
-    "allowNavigation": ["freeable.ai", "*.freeable.ai"]
+    "allowNavigation": ["*"]
   }
 }
